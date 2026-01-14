@@ -1,15 +1,14 @@
-const EventEmitter = require('events');
+const EventEmitter = require("events");
 
 //Creare emitter class
-class MyEmitter extends EventEmitter{};
+class MyEmitter extends EventEmitter {}
 //init object
 const myEmitter = new MyEmitter();
 //event listener
-myEmitter.on('event', () => console.log("Event active"));
+myEmitter.on("event", () => console.log("Event active"));
 
-//init event 
+//init event
 
-myEmitter.emit('event');
-myEmitter.emit('event');
-myEmitter.emit('event');
-
+myEmitter.emit("event");
+myEmitter.emit("event");
+myEmitter.emit("event");

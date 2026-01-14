@@ -1,7 +1,7 @@
-const { log } = require('console');
-const url = require('url')
+const { log } = require("console");
+const url = require("url");
 
-const myUrl = new URL('http://mywebsite.com/hello.html?id=100&status=active')
+const myUrl = new URL("http://mywebsite.com/hello.html?id=100&status=active");
 
 // SERIALIZED URL
 console.log(myUrl.href);
@@ -14,8 +14,7 @@ console.log(myUrl.search);
 // PARAMS OBJECT LIKE THE PREVIOUS ONE BUT IN OBJECT
 console.log(myUrl.searchParams);
 //ADD PARAMS
-myUrl.searchParams.append('abc','123')
+myUrl.searchParams.append("abc", "123");
 console.log(myUrl.searchParams);
 //LOOP THROW PARAMS
-myUrl.searchParams.forEach((value,name) => console.log(`${name} : ${value}`
-));
+myUrl.searchParams.forEach((value, name) => console.log(`${name} : ${value}`));
